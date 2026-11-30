@@ -97,10 +97,16 @@
         "gatewayAPI": "v1.6.2"
       },
       {
-        "version": "42.4.2",
-        "digest": "ae9b01171c1a9eb7f1738dc4bfc7fc293c5f98034728a678d6e3943c29d9ce5e",
+        "version": "42.4.3",
+        "digest": "894ea5b9c52315d1515b12787c2535d035f12cffdf702899f2d95bd1efd4b9ae",
         "kubeVersion": ">=1.30.0-0",
         "gatewayAPI": "v1.6.3"
+      },
+      {
+        "version": "43.0.0",
+        "digest": "29cbf019c5e013d9455c89fa29be66d2dd9007c84ed51b969220225fd1b7983c",
+        "kubeVersion": ">=1.30.0-0",
+        "gatewayAPI": "v1.7.0"
       }
     ]
   }
