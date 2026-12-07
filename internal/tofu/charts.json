@@ -103,8 +103,14 @@
         "gatewayAPI": "v1.6.3"
       },
       {
-        "version": "43.0.0",
-        "digest": "29cbf019c5e013d9455c89fa29be66d2dd9007c84ed51b969220225fd1b7983c",
+        "version": "43.0.1",
+        "digest": "69354a1a141f6222a24aef3726c6a626a29b6a31bef86d2141646d25bffa5682",
+        "kubeVersion": ">=1.30.0-0",
+        "gatewayAPI": "v1.7.0"
+      },
+      {
+        "version": "43.1.0",
+        "digest": "301a57a778c4ad7130dfe6bd13a5ed6c546551b9a22df45cc90a3fb206acf53f",
         "kubeVersion": ">=1.30.0-0",
         "gatewayAPI": "v1.7.0"
       }
