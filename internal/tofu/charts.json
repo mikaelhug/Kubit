@@ -49,8 +49,8 @@
         "kubeVersion": ">=1.25.0-0"
       },
       {
-        "version": "1.13.0",
-        "digest": "e57f010d2a8bcf0da5b8b03ffecf49c5bc35ddc2663588ce8f22b7567b6133ed",
+        "version": "1.13.1",
+        "digest": "8f1fce6959cb6fd900213d56a2b9ae39764302bfc26f08df6e81d12c7f834f4d",
         "kubeVersion": ">=1.34.0-0"
       }
     ]
@@ -111,6 +111,18 @@
       {
         "version": "43.1.0",
         "digest": "301a57a778c4ad7130dfe6bd13a5ed6c546551b9a22df45cc90a3fb206acf53f",
+        "kubeVersion": ">=1.30.0-0",
+        "gatewayAPI": "v1.7.0"
+      },
+      {
+        "version": "43.2.0",
+        "digest": "986772bf983897d8caef5bbe0e1b0672d14ab3fcf5ab74ff5c21be69307ada71",
+        "kubeVersion": ">=1.30.0-0",
+        "gatewayAPI": "v1.7.0"
+      },
+      {
+        "version": "43.3.0",
+        "digest": "a63ec2d7ab0668a5b1b40271e7e9cf33ff873ab67f3f32f708ccf1165cf84ef0",
         "kubeVersion": ">=1.30.0-0",
         "gatewayAPI": "v1.7.0"
       }
