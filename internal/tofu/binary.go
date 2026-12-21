@@ -20,13 +20,13 @@ import (
 	utilversion "k8s.io/apimachinery/pkg/util/version"
 )
 
-const Version = "1.13.11"
+const Version = "1.13.12"
 
 var checksums = map[string]string{
-	"darwin_arm64": "4566b9368d342ea4761705f2b617a05af78fac37970aa9e7b572bd5027c50449",
-	"darwin_amd64": "52cb9745f7d2c0c60429afa2f775c5462345baed6888168c1df42b8ac32d873e",
-	"linux_amd64":  "3bbd03884e96daa05e11c94ae3d785ba4506d945993c636868eb9b847e3298ba",
-	"linux_arm64":  "9ac9aba534832edfa9d667a818841374ec04c3355dd22d746fc3ca66a50f4c6a",
+	"darwin_arm64": "bf62a19ec5c3b3fbaf7209240abdb6a93e0d446b105977a82c37734799c52151",
+	"darwin_amd64": "2c49affe9dee02d066c03ea3c5f50222e89d3116bde0153029f6ce4d9295d033",
+	"linux_amd64":  "8b3aaaedb04ee0744419d9af85b19f86f7c2e9573c1624bb6cadd3d7ed4634db",
+	"linux_arm64":  "b7e63253f186194c3b6f3a394dc6b80ee3eda728d65014997cc38cec9d40f6cc",
 }
 
 var resolved sync.Map

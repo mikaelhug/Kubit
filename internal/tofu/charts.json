@@ -5,8 +5,13 @@
     "stepMinors": true,
     "steps": [
       {
-        "version": "v1.21.3",
-        "digest": "9ec67938b2981d8b333af61b3fcf53e26b4f6f5deb7ccda3de4ea116bb373a17",
+        "version": "v1.21.4",
+        "digest": "5c5c7bc9ef81192ea5b4e3f32cf5d1524557d39c26b86ef4f3ebd96429750ae2",
+        "kubeVersion": ">= 1.22.0-0"
+      },
+      {
+        "version": "v1.22.0",
+        "digest": "32282a777ad6a5719960dc9792877520bfa209dd5344e27f642860f28bd19301",
         "kubeVersion": ">= 1.22.0-0"
       }
     ]
@@ -121,8 +126,8 @@
         "gatewayAPI": "v1.7.0"
       },
       {
-        "version": "43.3.0",
-        "digest": "a63ec2d7ab0668a5b1b40271e7e9cf33ff873ab67f3f32f708ccf1165cf84ef0",
+        "version": "43.3.1",
+        "digest": "dab046af32b64911ab9be7f5406aefef7547f6a47b226362967c56577a9d4142",
         "kubeVersion": ">=1.30.0-0",
         "gatewayAPI": "v1.7.0"
       }
